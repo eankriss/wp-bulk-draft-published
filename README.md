@@ -37,13 +37,4 @@ On **Tools → Bulk Draft Published**, search results update automatically as yo
 
 The plugin changes the post status of selected content from `publish` to `draft`. It does not delete content or intentionally modify post type registration, post content, custom fields, taxonomies, or URLs.
 
-## Versioning
-
-When adding a new release:
-
-1. Create a new folder named `wp-bulk-draft-published-vX.Y.Z/`.
-2. Place the plugin files for that release inside the folder.
-3. Keep existing version folders if you want to preserve previous releases.
-4. Update this README only if the repository-wide features, organization, or usage instructions change.
-
 **Note:** Features can vary between versions. Refer to the files and documentation inside the relevant version folder to confirm what that release supports.
